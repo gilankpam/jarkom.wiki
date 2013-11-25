@@ -39,6 +39,8 @@ Restart ntp
 
 ### Perintah pendukung
 
+***
+
 **ntpq - Standard NTP query**
 
 `ntpq -p` 
