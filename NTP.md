@@ -10,9 +10,7 @@ Edit konfigurasi /etc/ntp.conf
 Tambahkan baris dibawah
 
 server 127.127.1.0
-
 fudge 127.127.1.0 stratum 10
-
 restrict 192.168.10.0 mask 255.255.255.0 notrap nomodify
 
 192.168.10.0 adalah network yang memakai service ntp server.
