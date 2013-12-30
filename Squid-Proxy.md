@@ -22,8 +22,8 @@ cache_peer proxy.uny.ac.id parent 3128 0 default
 Tambahkan iptables rule supaya trafic yang masuk diredirect ke proxy
 
 ```
-iptables -t nat -A PREROUTING -s 10.5.5.0/24 -i eth1 -p tcp -m tcp -j REDIRECT --to-ports 3128
-iptables -t nat -A OUTPUT -s 10.5.5.0/24 -p tcp -m owner ! --uid-owner 13 -m tcp -j REDIRECT --to-ports 3128\
+iptables -t nat -A PREROUTING -s 192.168.1.0/24 -i eth1 -p tcp -m tcp -j REDIRECT --to-ports 3128
+iptables -t nat -A OUTPUT -s 192.168.1.0/24 -p tcp -m owner ! --uid-owner 13 -m tcp -j REDIRECT --to-ports 3128
 ```
 
 ## Restart squid proxy
