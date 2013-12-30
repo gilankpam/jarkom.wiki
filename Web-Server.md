@@ -16,10 +16,12 @@ Tambah virtual host apache dan bikin folder
 
 `/etc/apache2/sites-available/gilankpam.com`
 
-`<VirtualHost *:80>
+```
+<VirtualHost *:80>
     ServerName gilankpam.com
     DocumentRoot /var/www/gilankpam.com/public_html
-</VirtualHost>`
+</VirtualHost>
+```
 
 `sudo mkdir /var/www/gilankpam.com/public_html -p`
 
