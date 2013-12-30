@@ -10,3 +10,4 @@
 
 [Web Server](https://github.com/gilankpam/jarkom/wiki/Web-Server)
 
+[Proxy Server](https://github.com/gilankpam/jarkom/wiki/Squid-Proxy)
