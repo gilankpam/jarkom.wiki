@@ -17,3 +17,5 @@
 [Proxy Server](https://github.com/gilankpam/jarkom/wiki/Squid-Proxy)
 
 [Monitoring dengan Cacti](https://github.com/gilankpam/jarkom/wiki/Cacti)
+
+[DNS](https://github.com/gilankpam/jarkom/wiki/DNS)
