@@ -1,5 +1,7 @@
 # Index
 
+[SSH](https://github.com/gilankpam/jarkom/wiki/SSH)
+
 [FTP](https://github.com/gilankpam/jarkom/wiki/FTP)
 
 [DHCP](https://github.com/gilankpam/jarkom/wiki/DHCP)
