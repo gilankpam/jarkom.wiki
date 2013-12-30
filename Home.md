@@ -12,6 +12,8 @@
 
 [Web Server](https://github.com/gilankpam/jarkom/wiki/Web-Server)
 
+[MySql Server](https://github.com/gilankpam/jarkom/wiki/MySQL-Server)
+
 [Proxy Server](https://github.com/gilankpam/jarkom/wiki/Squid-Proxy)
 
 [Monitoring dengan Cacti](https://github.com/gilankpam/jarkom/wiki/Cacti)
