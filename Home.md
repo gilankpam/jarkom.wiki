@@ -1,7 +1,5 @@
 # Index
 
-***
-
 [FTP](https://github.com/gilankpam/jarkom/wiki/FTP)
 
 [DHCP](https://github.com/gilankpam/jarkom/wiki/DHCP)
