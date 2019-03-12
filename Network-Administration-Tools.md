@@ -1,5 +1,5 @@
-Nama : Ismail Jamil J. <br>
-NIM  : D11161050
+Nama : Idad Ganteung (Best Frend). <br>
+NIM  : D11161048
 
 # **Network Administration Tools**
 1. Ubuntu Server 16.04
